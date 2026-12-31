@@ -76,6 +76,11 @@
    "seconds": 117
   },
   {
+   "name": "S.T.A.Y.",
+   "file": "S.T.A.Y..json",
+   "seconds": 384
+  },
+  {
    "name": "Stay",
    "file": "Stay.json",
    "seconds": 412
@@ -84,6 +89,11 @@
    "name": "The Wormhole",
    "file": "The Wormhole.json",
    "seconds": 91
+  },
+  {
+   "name": "What Happens Now",
+   "file": "What Happens Now.json",
+   "seconds": 146
   },
   {
    "name": "Who's They",
