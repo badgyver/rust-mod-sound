@@ -1,6 +1,11 @@
 {
  "songs": [
   {
+   "name": "A Place Among the Stars",
+   "file": "A Place Among the Stars.json",
+   "seconds": 207
+  },
+  {
    "name": "Afraid of Time",
    "file": "Afraid of Time.json",
    "seconds": 153
@@ -39,6 +44,11 @@
    "name": "No Need to Come Back",
    "file": "No Need to Come Back.json",
    "seconds": 273
+  },
+  {
+   "name": "Running Out",
+   "file": "Running Out.json",
+   "seconds": 117
   },
   {
    "name": "Stay",
