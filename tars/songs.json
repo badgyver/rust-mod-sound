@@ -26,6 +26,11 @@
    "seconds": 507
   },
   {
+   "name": "Day One Dark",
+   "file": "Day One Dark.json",
+   "seconds": 417
+  },
+  {
    "name": "Day One",
    "file": "Day One.json",
    "seconds": 199
@@ -39,6 +44,11 @@
    "name": "Dust",
    "file": "Dust.json",
    "seconds": 341
+  },
+  {
+   "name": "First Step",
+   "file": "First Step.json",
+   "seconds": 108
   },
   {
    "name": "Flying Drone",
