@@ -21,6 +21,11 @@
    "seconds": 127
   },
   {
+   "name": "Coward",
+   "file": "Coward.json",
+   "seconds": 507
+  },
+  {
    "name": "Dust",
    "file": "Dust.json",
    "seconds": 341
@@ -34,6 +39,11 @@
    "name": "I'm Going Home",
    "file": "I'm Going Home.json",
    "seconds": 349
+  },
+  {
+   "name": "Imperfect Lock",
+   "file": "Imperfect Lock.json",
+   "seconds": 415
   },
   {
    "name": "Message from Home",
