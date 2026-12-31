@@ -1,6 +1,11 @@
 {
  "songs": [
   {
+   "name": "Afraid of Time",
+   "file": "Afraid of Time.json",
+   "seconds": 153
+  },
+  {
    "name": "Atmospheric Entry",
    "file": "Atmospheric Entry.json",
    "seconds": 101
