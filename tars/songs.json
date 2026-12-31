@@ -26,6 +26,11 @@
    "seconds": 507
   },
   {
+   "name": "Day One",
+   "file": "Day One.json",
+   "seconds": 229
+  },
+  {
    "name": "Detach",
    "file": "Detach.json",
    "seconds": 402
@@ -94,6 +99,11 @@
    "name": "What Happens Now",
    "file": "What Happens Now.json",
    "seconds": 146
+  },
+  {
+   "name": "Where We're Going",
+   "file": "Where We're Going.json",
+   "seconds": 461
   },
   {
    "name": "Who's They",
