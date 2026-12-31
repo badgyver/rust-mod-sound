@@ -4,6 +4,16 @@
    "name": "Cornfield Chase",
    "file": "Cornfield Chase.json",
    "seconds": 127
+  },
+  {
+   "name": "Dust",
+   "file": "Dust.json",
+   "seconds": 341
+  },
+  {
+   "name": "Flying Drone",
+   "file": "Flying Drone.json",
+   "seconds": 113
   }
  ]
 }
