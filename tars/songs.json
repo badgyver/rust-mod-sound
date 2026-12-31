@@ -26,6 +26,11 @@
    "seconds": 507
   },
   {
+   "name": "Detach",
+   "file": "Detach.json",
+   "seconds": 402
+  },
+  {
    "name": "Dust",
    "file": "Dust.json",
    "seconds": 341
@@ -59,6 +64,11 @@
    "name": "No Need to Come Back",
    "file": "No Need to Come Back.json",
    "seconds": 273
+  },
+  {
+   "name": "No Time for Caution",
+   "file": "No Time for Caution.json",
+   "seconds": 246
   },
   {
    "name": "Running Out",
